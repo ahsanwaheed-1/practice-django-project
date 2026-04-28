@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thank You</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 600px;
+      margin: 80px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    a {
+      color: #b91c1c; /* Tailwind red-700 */
+      text-decoration: underline;
+    }
+
+    a:hover {
+      color: #7f1d1d; /* darker on hover */
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Thank You!</h1>
+  <p>Your feedback has been recorded.</p>
+
+  <p>If you have more to say, you can
+    <a href="{% url 'feedback' %}">submit another feedback</a> response.
+  </p>
+
+</body>
+</html>
